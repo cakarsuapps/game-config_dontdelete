@@ -1,7 +1,14 @@
 {
-  "remote": { "timeoutSeconds": 6, "cacheHours": 168 },
+  "remote": {
+    "timeoutSeconds": 6,
+    "cacheHours": 168
+  },
   "appGate": {
-    "maintenance": { "on": false, "message": "", "until": "" },
+    "maintenance": {
+      "on": false,
+      "message": "",
+      "until": ""
+    },
     "android": {
       "minVersion": "",
       "recommendedVersion": "",
@@ -13,5 +20,269 @@
       "storeUrl": "https://apps.apple.com/app/id6839810446"
     }
   },
-  "experiments": { "items": [] }
+  "experiments": {
+    "items": []
+  },
+  "seasons": {
+    "more": [
+      {
+        "id": "newyear",
+        "from": "12-20",
+        "to": "01-03",
+        "priority": 10,
+        "name": {
+          "en": "New Year",
+          "tr": "Yılbaşı"
+        },
+        "colors": [
+          "#C8102E",
+          "#1E7B4A",
+          "#F4D35E"
+        ],
+        "launcher": {
+          "id": "season_newyear",
+          "en": "Snowball sleigh",
+          "tr": "Kartopu kızağı"
+        },
+        "prefetchDays": 10,
+        "minVersion": "1.1.0",
+        "art": {
+          "garland": "blastival/seasons/newyear/garland.png",
+          "hub": "blastival/seasons/newyear/hub.jpg",
+          "hub_aurora_peaks": "blastival/seasons/newyear/hub_aurora_peaks.jpg",
+          "hub_autumn_orchard": "blastival/seasons/newyear/hub_autumn_orchard.jpg",
+          "hub_beach": "blastival/seasons/newyear/hub_beach.jpg",
+          "hub_candy_cane_village": "blastival/seasons/newyear/hub_candy_cane_village.jpg",
+          "hub_canyon_bazaar": "blastival/seasons/newyear/hub_canyon_bazaar.jpg",
+          "hub_city": "blastival/seasons/newyear/hub_city.jpg",
+          "hub_coral_lagoon": "blastival/seasons/newyear/hub_coral_lagoon.jpg",
+          "hub_desert": "blastival/seasons/newyear/hub_desert.jpg",
+          "hub_dune_caravan": "blastival/seasons/newyear/hub_dune_caravan.jpg",
+          "hub_firefly_camp": "blastival/seasons/newyear/hub_firefly_camp.jpg",
+          "hub_forest": "blastival/seasons/newyear/hub_forest.jpg",
+          "hub_frozen_lake": "blastival/seasons/newyear/hub_frozen_lake.jpg",
+          "hub_harbor_docks": "blastival/seasons/newyear/hub_harbor_docks.jpg",
+          "hub_holiday_square": "blastival/seasons/newyear/hub_holiday_square.jpg",
+          "hub_lighthouse_cove": "blastival/seasons/newyear/hub_lighthouse_cove.jpg",
+          "hub_mill_creek": "blastival/seasons/newyear/hub_mill_creek.jpg",
+          "hub_mushroom_glade": "blastival/seasons/newyear/hub_mushroom_glade.jpg",
+          "hub_neon_avenue": "blastival/seasons/newyear/hub_neon_avenue.jpg",
+          "hub_night_market": "blastival/seasons/newyear/hub_night_market.jpg",
+          "hub_night_parade": "blastival/seasons/newyear/hub_night_parade.jpg",
+          "hub_palm_springs": "blastival/seasons/newyear/hub_palm_springs.jpg",
+          "hub_rooftop_gardens": "blastival/seasons/newyear/hub_rooftop_gardens.jpg",
+          "hub_sunset_boardwalk": "blastival/seasons/newyear/hub_sunset_boardwalk.jpg",
+          "hub_winter": "blastival/seasons/newyear/hub_winter.jpg",
+          "level": "blastival/seasons/newyear/level.jpg"
+        }
+      },
+      {
+        "id": "valentine",
+        "from": "02-10",
+        "to": "02-15",
+        "priority": 10,
+        "name": {
+          "en": "Valentine's Day",
+          "tr": "Sevgililer Günü"
+        },
+        "colors": [
+          "#E0457B",
+          "#FFB3C7"
+        ],
+        "launcher": {
+          "id": "season_valentine",
+          "en": "Heart catapult",
+          "tr": "Kalpli mancınık"
+        },
+        "prefetchDays": 10,
+        "minVersion": "1.1.0",
+        "art": {
+          "garland": "blastival/seasons/valentine/garland.png",
+          "hub": "blastival/seasons/valentine/hub.jpg",
+          "level": "blastival/seasons/valentine/level.jpg"
+        }
+      },
+      {
+        "id": "ramazan",
+        "theme": "ramadan",
+        "calendar": "hijri",
+        "from": "10-01",
+        "days": 3,
+        "dates": {
+          "2027": "03-09"
+        },
+        "countries": [
+          "TR"
+        ],
+        "everywhere": false,
+        "priority": 20,
+        "name": {
+          "en": "Ramadan Feast",
+          "tr": "Ramazan Bayramı"
+        },
+        "colors": [
+          "#1F6F8B",
+          "#F2C14E"
+        ],
+        "launcher": {
+          "id": "season_feast",
+          "en": "Lantern launcher",
+          "tr": "Fenerli fırlatıcı"
+        },
+        "prefetchDays": 10,
+        "minVersion": "1.1.0",
+        "art": {
+          "garland": "blastival/seasons/ramazan/garland.png",
+          "hub": "blastival/seasons/ramazan/hub.jpg",
+          "level": "blastival/seasons/ramazan/level.jpg"
+        }
+      },
+      {
+        "id": "april23",
+        "from": "04-20",
+        "to": "04-24",
+        "countries": [
+          "TR"
+        ],
+        "everywhere": false,
+        "priority": 20,
+        "name": {
+          "en": "Children's Day",
+          "tr": "23 Nisan"
+        },
+        "colors": [
+          "#E30A17",
+          "#FFFFFF"
+        ],
+        "launcher": {
+          "id": "season_april23",
+          "en": "Kite launcher",
+          "tr": "Uçurtma fırlatıcı"
+        },
+        "prefetchDays": 10,
+        "minVersion": "1.1.0",
+        "art": {
+          "garland": "blastival/seasons/april23/garland.png",
+          "hub": "blastival/seasons/april23/hub.jpg",
+          "level": "blastival/seasons/april23/level.jpg"
+        }
+      },
+      {
+        "id": "kurban",
+        "theme": "sacrifice",
+        "calendar": "hijri",
+        "from": "12-10",
+        "days": 4,
+        "dates": {
+          "2027": "05-16"
+        },
+        "countries": [
+          "TR"
+        ],
+        "everywhere": false,
+        "priority": 20,
+        "name": {
+          "en": "Feast of Sacrifice",
+          "tr": "Kurban Bayramı"
+        },
+        "colors": [
+          "#2E7D32",
+          "#F2C14E"
+        ],
+        "launcher": {
+          "id": "season_feast",
+          "en": "Lantern launcher",
+          "tr": "Fenerli fırlatıcı"
+        },
+        "prefetchDays": 10,
+        "minVersion": "1.1.0",
+        "art": {
+          "garland": "blastival/seasons/kurban/garland.png",
+          "hub": "blastival/seasons/kurban/hub.jpg",
+          "level": "blastival/seasons/kurban/level.jpg"
+        }
+      },
+      {
+        "id": "summer",
+        "from": "07-01",
+        "to": "07-31",
+        "priority": 5,
+        "name": {
+          "en": "Summer Festival",
+          "tr": "Yaz Festivali"
+        },
+        "colors": [
+          "#00A8E8",
+          "#FFD23F"
+        ],
+        "launcher": {
+          "id": "season_summer",
+          "en": "Water balloon cannon",
+          "tr": "Su balonu topu"
+        },
+        "prefetchDays": 10,
+        "minVersion": "1.1.0",
+        "art": {
+          "garland": "blastival/seasons/summer/garland.png",
+          "hub": "blastival/seasons/summer/hub.jpg",
+          "level": "blastival/seasons/summer/level.jpg"
+        }
+      },
+      {
+        "id": "republic",
+        "from": "10-27",
+        "to": "10-30",
+        "countries": [
+          "TR"
+        ],
+        "everywhere": false,
+        "priority": 20,
+        "name": {
+          "en": "Republic Day",
+          "tr": "29 Ekim"
+        },
+        "colors": [
+          "#E30A17",
+          "#FFFFFF"
+        ],
+        "launcher": {
+          "id": "season_april23",
+          "en": "Kite launcher",
+          "tr": "Uçurtma fırlatıcı"
+        },
+        "prefetchDays": 10,
+        "minVersion": "1.1.0",
+        "art": {
+          "hub": "blastival/seasons/republic/hub.jpg",
+          "level": "blastival/seasons/republic/level.jpg"
+        }
+      },
+      {
+        "id": "halloween",
+        "from": "10-25",
+        "to": "10-31",
+        "priority": 10,
+        "name": {
+          "en": "Halloween",
+          "tr": "Cadılar Bayramı"
+        },
+        "colors": [
+          "#FF7518",
+          "#4B0082"
+        ],
+        "launcher": {
+          "id": "season_halloween",
+          "en": "Pumpkin catapult",
+          "tr": "Balkabağı mancınığı"
+        },
+        "prefetchDays": 10,
+        "minVersion": "1.1.0",
+        "art": {
+          "garland": "blastival/seasons/halloween/garland.png",
+          "hub": "blastival/seasons/halloween/hub.jpg",
+          "level": "blastival/seasons/halloween/level.jpg"
+        }
+      }
+    ]
+  }
 }
