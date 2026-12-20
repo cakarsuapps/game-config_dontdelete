@@ -253,6 +253,7 @@
         "prefetchDays": 10,
         "minVersion": "1.1.0",
         "art": {
+          "garland": "blastival/seasons/republic/garland.png",
           "hub": "blastival/seasons/republic/hub.jpg",
           "level": "blastival/seasons/republic/level.jpg"
         }
